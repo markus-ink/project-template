@@ -1,9 +1,11 @@
 # AGENTS.md
 
-<!-- markus:begin v63 -->
+<!-- markus:begin v64 -->
 <!-- Markus rewrites everything between these markers (Markus rules). Do not change it. To add rules, write them under "Project rules" below. -->
 
 This repository is a spec repository managed by **Markus**. People edit it from the Markus editor, and AI agents edit the files in this folder directly. Because it is edited from both sides at the same time, follow the rules below. If they conflict with "Project rules" below, these rules take precedence.
+
+When you have this repository's files open locally, edit the files directly. When you don't (a phone app, claude.ai, and so on), use the Markus MCP (`https://mcp.markus.ink/mcp`), and if there's no MCP, use the CLI (`npx markus-ink`).
 
 ## 1. Before you start
 
@@ -84,6 +86,7 @@ Before you create or change a file, always read the file below. If you write wit
 
 ## 4. Commit and push
 
+- With the **MCP or CLI**: what you write goes to the AI draft and shows up in Markus as unsaved changes. Don't save unless asked. When you finish, say "Review and save the changes in Markus". Only when asked to save, save with the MCP's `save_draft` or `npx markus-ink save -m "<headline>"`.
 - In a **folder written out by Markus**: don't commit or push. People save in Markus (your changes show up there as unsaved changes). When you finish, say "Review and save the changes in Markus". A commit isn't kept in Markus and disappears the next time Markus updates `.git`. There is nowhere to push to.
 - In a **clone**:
   - Don't commit or push unless asked (people want to check your changes in Markus before saving). When you finish, if the folder is syncing with Markus, say "Review and save the changes in Markus"; if not, ask whether you may push.
