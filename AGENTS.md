@@ -1,6 +1,6 @@
 # AGENTS.md
 
-<!-- markus:begin v64 -->
+<!-- markus:begin v66 -->
 <!-- Markus rewrites everything between these markers (Markus rules). Do not change it. To add rules, write them under "Project rules" below. -->
 
 This repository is a spec repository managed by **Markus**. People edit it from the Markus editor, and AI agents edit the files in this folder directly. Because it is edited from both sides at the same time, follow the rules below. If they conflict with "Project rules" below, these rules take precedence.
@@ -73,7 +73,7 @@ Before you create or change a file, always read the file below. If you write wit
 | `docs/Features/Login.md`, `docs/Features/` | A path from the top of the repository (a trailing `/` means a folder) |
 | `docs/Features/Login.md:42-48` | Lines 42–48 of that file. Count from line 1, including the frontmatter |
 | `sheets/Budget/Monthly.csv B2:D7` | Rows 2–7, columns B–D of that CSV |
-| A Markus project link (`https://…/p/<project>/…`) | Don't open it (it requires login). Find the file by the ulid in the URL as above (`?row=<ulid>` is a database row; `…/files?file=<ulid>` is a stored file, so look in `files/`; `…/files?folder=<folder>` is `files/<folder>/`). In `…/-/<path>`, what follows `-/` is the path |
+| A Markus project link (`https://…/p/<project>/…`) | Don't open it (it requires login). Find the file by the ulid in the URL as above (`?row=<ulid>` is a database row; `…/files/<folder>?row=<ulid>` and `…/files?file=<ulid>` are stored files, so look in `files/`; `…/files/<folder>` is `files/<folder>/`). In `…/-/<path>`, what follows `-/` is the path |
 
 - If the lines you were given don't match what the person is talking about, this folder is out of date. Update it as described in 1.
 

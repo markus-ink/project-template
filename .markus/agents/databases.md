@@ -11,7 +11,7 @@ These are the rules for creating or changing database rows, `_database.yml`, and
 - The order of databases in the sidebar is the top-level `rank` in `_database.yml` (written when someone drags a database in Markus). Don't write it for a new database (databases without a `rank` come after the ones that have one, by `ulid`, that is, in creation order). Don't change or remove an existing `rank` unless asked.
 - Row file names and `ulid`s work the same way as pages (`pages.md`).
 - A database created in Markus may have a folder name like `Untitled database 7KQX` (ending in the last 4 characters of its ulid; `無題のデータベース 7KQX` in Japanese), `Untitled database` or `Untitled database 2` until it's saved in Markus, even though it has a name. This is normal: don't rename the folder, write to it as it is (the `database:` of database blocks on pages also points to that folder name), and don't point it out to the person. Markus renames the folder to match the name, and rewrites the blocks, when that database is saved.
-- `rank` is the order on boards and in manual sorting. You may omit it for new rows (rows without it come after the rows that have one, in creation order, that is, by `ulid`).
+- `rank` is the order on boards and in manual sorting. You may omit it for new rows (rows without it come after the rows that have one, in creation order, that is, by `ulid`). When someone drags a row between rows without a `rank`, Markus writes a `rank` starting with `~` (`~01K…`) only on the moved row (a row without a `rank` is treated as having `~` followed by its `ulid`, and the moved row goes between). Like any other `rank`, it sorts as text, so don't change or remove it unless asked.
 - Express a hand-picked order with `rank` (dragging rows in Markus rewrites it). Don't create a property only for sorting (such as "List order"): if you use it in `sort`, dragging in Markus no longer changes the order.
 
 ## 2. `_database.yml`
@@ -65,6 +65,7 @@ view:                             # The view of the database page (the full page
 ## 3. Properties (a row's frontmatter)
 
 - Write a row's properties in the frontmatter. Types and options follow `properties` in `_database.yml`.
+- A row can only have properties listed in `properties` (with exactly the same name, including case). Add a new property to `properties` first. Write person values as `handle`s from `.markus/members.yml` (not names).
 - Every database row has `created_by`, the person who created it. For new rows, the formatter adds `ai:<person>` (AGENTS.md) even if you don't write it. Don't add or change the value on existing rows.
 
 ```yaml

@@ -125,6 +125,7 @@ tab: Monthly
   - Colors go on `<col color>` (column), `<tr color>` (row), and `<td color>` (cell); widths go on `<col width>` (px). If you don't need them, you can leave out `<colgroup>`.
   - Column alignment goes on `<col align="center">` or `<col align="right">` (for number columns, say). Don't write left alignment. Put alignment only on columns (not on `<td>` or `<tr>`).
   - Each cell is one line of Markdown; use `<br>` for line breaks.
+  - Don't merge cells (don't write `colspan` or `rowspan`; Markus tables have no merged cells).
 - Color names are `gray` `brown` `orange` `yellow` `green` `blue` `purple` `pink` `red`. For background colors, add `_bg` (`yellow_bg`). Don't use `style` attributes or hex color codes.
   - To fill a whole paragraph, heading, or list item, wrap all of its text in one background-color `<span>` (`## <span color="blue_bg">Heading</span>`, `- <span color="yellow_bg">Item text</span>`). Markus then fills the whole block.
   - To use a text color and a background color together, write the text-color `<span>` inside the background-color `<span>` (`<span color="yellow_bg">before <span color="red">red part</span> after</span>`). Don't split the background-color `<span>` around the text color.
